@@ -1,0 +1,6 @@
+Instalar (previamente con Python instalado):
+
+
+pip install jupyterlab
+
+Luego en este directorio (si no hay problema de variables de entorno, de lo contrario tocara ajustar el PATH) ejecutar el comando jupyter lab (Listo:D)
